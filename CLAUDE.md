@@ -35,6 +35,10 @@ python Python/MiniCad.py
 
 There are no tests and no linters.
 
+## Creating PowerPoint
+
+When creating a PowerPoint presentation (.pptx), use the `document-skills:pptx` skill from the `document-skills@anthropic-agent-skills` plugin. Do not use `anthropic-skills:pptx` or a slide-deck artifact type.
+
 ## MiniCad architecture (step 04 and later)
 
 - **Model** (`Models/Model.cs`) is a `Component` (so it can be dropped onto `MainForm` in the designer) that holds a `LinkedList<Figure>` and fires `Update` when it changes.
