@@ -18,7 +18,8 @@ Teaching material for object-oriented programming. The repo has no shared librar
   - 06: a deliberate **anti-example** for comparison with 05. It has the same user-visible behavior, but `Controllers/` (CommandManager/Command) is removed, and `View` handles mouse events, input-step state and the current mode itself with `switch (DrawingMode)`. Keep its behavior identical to 05 and don't "improve" it back toward OOP.
 - `OOP.Samples.JavaScript/`: self-contained single-file HTML pages (inline `<script>`, canvas). There is no build step; open them in a browser. `BlockBreaker.Original.html` is the procedural starting point, and `BlockBreaker.OOP.1` through `.6` refactor it into classes step by step. `MiniCad.html` and `MiniCad.0.html` are JS ports of the MiniCad idea. `Web.config` exists only so Visual Studio can host the folder as a website project.
 - `Python/`: standalone tkinter ports (`MiniCad.py`, `BlockBreaker.OOP.6.py`).
-- `README.md`: Mermaid class diagrams for the JS samples. When you change a sample's class structure, update its diagram.
+- `README.md` (English) and `README.jp.md` (Japanese) have the same structure: key points, a step-by-step manual, and Mermaid class diagrams for the JS samples. Keep the two in sync. When you change a sample's class structure or add a step, update both.
+- `Documents/`: `MiniCad.Comparison.pptx` (a 4-slide deck comparing MiniCad.05 with 06) and its template `my.potx`.
 
 ## Commands
 
